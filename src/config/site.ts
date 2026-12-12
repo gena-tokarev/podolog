@@ -32,4 +32,5 @@ export const siteConfig = {
 
 export const postalStreetAddress = `${siteConfig.address.street}, piętro ${siteConfig.address.floor}, gabinet ${siteConfig.address.office}`;
 
-export const mapsUrl = `https://www.google.com/maps/search/?api=1&query=${encodeURIComponent(`${siteConfig.address.street}, ${siteConfig.address.city}`)}`;
+export const mapsUrl =
+  "https://www.google.com/maps/dir/?api=1&destination=Podolog+Warszawa+Wola,+Marcina+Kasprzaka+31,+01-234+Warszawa";
