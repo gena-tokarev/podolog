@@ -32,5 +32,8 @@
     "instagramLabel": "Instagram — link zostanie dodany wkrótce",
     "imageAlt": "Jasne, nowoczesne wnętrze gabinetu podologicznego w Warszawie"
   },
-  "languageSwitcher": "Zmień język"
+  "languageSwitcher": "Zmień język",
+  "footer": {
+    "privacy": "Polityka prywatności"
+  }
 }

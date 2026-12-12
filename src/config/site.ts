@@ -20,6 +20,11 @@ export const siteConfig = {
       "https://www.facebook.com/people/Podolog-Warszawa/61565163163955",
     instagramUrl: "https://www.instagram.com/podolog_warsaw",
   },
+  legal: {
+    owner: "Daria Zhadan",
+    nip: "5273171364",
+    postalAddress: "ul. Marcina Kasprzaka 31 lok. 230, 01-234 Warszawa",
+  },
   bookingUrl:
     "https://booksy.com/pl-pl/297783_podolog-warszawa-wola_podologia_3_warszawa",
   siteUrl: "https://podolog-warsaw.pl",
