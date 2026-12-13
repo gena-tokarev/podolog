@@ -32,5 +32,8 @@
     "instagramLabel": "Instagram — link coming soon",
     "imageAlt": "Bright modern podology practice interior in Warsaw"
   },
-  "languageSwitcher": "Change language"
+  "languageSwitcher": "Change language",
+  "footer": {
+    "privacy": "Privacy policy"
+  }
 }

@@ -1,5 +1,6 @@
 import { Check, MapPin, Phone } from "lucide-react";
 import Image from "next/image";
+import Link from "next/link";
 
 import { buttonVariants } from "@/components/ui/button";
 import { mapsUrl, siteConfig } from "@/config/site";
@@ -198,6 +199,13 @@ export function Hero({ locale, dictionary }: HeroProps) {
               )}
             </div>
           </div>
+
+          <Link
+            href={`/${locale}/privacy`}
+            className="mt-6 rounded-sm text-xs font-medium text-white/60 underline decoration-white/25 underline-offset-4 transition-colors hover:text-white hover:decoration-white/70 focus-visible:outline-2 focus-visible:outline-offset-4 focus-visible:outline-white sm:mt-8"
+          >
+            {dictionary.footer.privacy}
+          </Link>
         </main>
       </div>
 

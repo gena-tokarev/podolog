@@ -32,5 +32,8 @@
     "instagramLabel": "Instagram — посилання буде додано незабаром",
     "imageAlt": "Світлий сучасний інтер’єр кабінету подолога у Варшаві"
   },
-  "languageSwitcher": "Змінити мову"
+  "languageSwitcher": "Змінити мову",
+  "footer": {
+    "privacy": "Політика конфіденційності"
+  }
 }
