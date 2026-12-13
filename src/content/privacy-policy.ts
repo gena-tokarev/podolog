@@ -61,7 +61,7 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         heading: "4. Instagram i automatyczny asystent AI",
         paragraphs: [
           "Na wiadomości na Instagramie @podolog_warsaw w pierwszej kolejności odpowiada automatyczny asystent AI; jego wiadomości są oznaczone symbolem 🤖. Asystent podaje informacje o gabinecie, usługach, dojeździe i rezerwacji w Booksy. Nie stawia diagnoz, nie udziela porad medycznych i nie podejmuje wobec Pani/Pana żadnych decyzji. Wszystkie rozmowy czyta specjalista z gabinetu, który może odpowiedzieć osobiście.",
-          "Aby asystent mógł odpowiedzieć, treść wiadomości (także wiadomości głosowe zamienione na tekst) jest przekazywana przez platformę SendPulse na nasz serwer w Niemczech, a następnie do modelu językowego OpenAI. Zdjęcia nie są przekazywane do OpenAI: ogląda je wyłącznie specjalista na Instagramie.",
+          "Aby asystent mógł odpowiedzieć, treść wiadomości tekstowych jest przekazywana przez platformę SendPulse na nasz serwer w Niemczech, a następnie do modelu językowego w usłudze Hetzner, działającej wyłącznie w centrach danych w Europie. Wiadomości głosowe nie są zamieniane na tekst ani przekazywane asystentowi: odsłuchuje je specjalista. Zdjęć asystent również nie otrzymuje: ogląda je wyłącznie specjalista na Instagramie.",
           "Prosimy nie przesyłać w czacie danych, które nie są potrzebne do kontaktu lub oceny problemu (np. numeru PESEL).",
         ],
       },
@@ -73,16 +73,15 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         items: [
           "Booksy International sp. z o.o.: system rezerwacji wizyt;",
           "Meta Platforms Ireland Ltd.: Instagram;",
-          "SendPulse: platforma obsługi wiadomości na Instagramie;",
-          "OpenAI: model językowy, który przygotowuje odpowiedzi asystenta i zamienia wiadomości głosowe na tekst;",
-          "Hetzner Online GmbH (Niemcy): serwer, na którym działają strona internetowa i asystent;",
+          "SendPulse Inc. (USA): platforma obsługi wiadomości na Instagramie;",
+          "Hetzner Online GmbH (Niemcy): serwer, na którym działają strona internetowa i asystent, oraz model językowy przygotowujący odpowiedzi asystenta (przetwarzanie wyłącznie w UE);",
           "biuro rachunkowe i doradcy prawni.",
         ],
       },
       {
         heading: "6. Przekazywanie danych poza EOG",
         paragraphs: [
-          "OpenAI, Meta i SendPulse mogą przetwarzać dane także poza Europejskim Obszarem Gospodarczym, w tym w USA. W takim przypadku dane są chronione na podstawie decyzji Komisji Europejskiej stwierdzającej odpowiedni stopień ochrony (EU-US Data Privacy Framework) lub standardowych klauzul umownych zatwierdzonych przez Komisję Europejską.",
+          "Meta i SendPulse mogą przetwarzać dane także poza Europejskim Obszarem Gospodarczym, w tym w USA. W takim przypadku dane są chronione na podstawie decyzji Komisji Europejskiej stwierdzającej odpowiedni stopień ochrony (EU-US Data Privacy Framework) lub standardowych klauzul umownych zatwierdzonych przez Komisję Europejską.",
         ],
       },
       {
@@ -91,7 +90,7 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
           "dane związane z wizytami: przez czas realizacji usług, a następnie przez okres wynikający z przepisów lub potrzebny do obrony roszczeń; zdjęcia i nagrania w karcie klienta: planowo 5 lat;",
           "dane rozliczeniowe: zgodnie z przepisami podatkowymi;",
           "wiadomości na Instagramie: do 12 miesięcy od ostatniego kontaktu, chyba że staną się częścią dokumentacji klienta;",
-          "techniczne zapisy pracy asystenta na naszym serwerze: do 14 dni. OpenAI może przechowywać przesłane treści do 30 dni w celu wykrywania nadużyć i nie wykorzystuje ich do trenowania modeli.",
+          "techniczne zapisy pracy asystenta na naszym serwerze: do 14 dni. Hetzner nie przechowuje treści przesyłanych do modelu językowego i nie wykorzystuje ich do trenowania modeli.",
         ],
       },
       {
@@ -167,7 +166,7 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         heading: "4. Instagram and the automated AI assistant",
         paragraphs: [
           "Messages to @podolog_warsaw on Instagram are first answered by an automated AI assistant; its messages are marked with 🤖. The assistant gives information about the practice, its services, directions and booking in Booksy. It does not diagnose, does not give medical advice and does not make any decisions about you. A specialist from the practice reads all conversations and can reply personally.",
-          "So that the assistant can reply, the content of your messages (including voice messages converted to text) is passed through the SendPulse platform to our server in Germany and then to an OpenAI language model. Photos are not sent to OpenAI: only the specialist looks at them on Instagram.",
+          "So that the assistant can reply, the content of your text messages is passed through the SendPulse platform to our server in Germany and then to a language model run by Hetzner exclusively in European data centres. Voice messages are not converted to text or passed to the assistant: the specialist listens to them. The assistant does not receive photos either: only the specialist looks at them on Instagram.",
           "Please do not send data in the chat that is not needed to contact you or to assess your problem (e.g. your national ID number).",
         ],
       },
@@ -179,16 +178,15 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         items: [
           "Booksy International sp. z o.o.: appointment booking;",
           "Meta Platforms Ireland Ltd.: Instagram;",
-          "SendPulse: the platform that handles Instagram messages;",
-          "OpenAI: the language model that prepares the assistant's replies and converts voice messages to text;",
-          "Hetzner Online GmbH (Germany): the server that runs the website and the assistant;",
+          "SendPulse Inc. (USA): the platform that handles Instagram messages;",
+          "Hetzner Online GmbH (Germany): the server that runs the website and the assistant, and the language model that prepares the assistant's replies (processing only in the EU);",
           "our accountant and legal advisers.",
         ],
       },
       {
         heading: "6. Transfers outside the EEA",
         paragraphs: [
-          "OpenAI, Meta and SendPulse may also process data outside the European Economic Area, including in the USA. In that case your data is protected by a European Commission adequacy decision (EU-US Data Privacy Framework) or by standard contractual clauses approved by the European Commission.",
+          "Meta and SendPulse may also process data outside the European Economic Area, including in the USA. In that case your data is protected by a European Commission adequacy decision (EU-US Data Privacy Framework) or by standard contractual clauses approved by the European Commission.",
         ],
       },
       {
@@ -197,7 +195,7 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
           "appointment data: for as long as we provide our services, then for the period required by law or needed to defend claims; photos and recordings in your client file: planned 5 years;",
           "accounting data: as required by tax law;",
           "Instagram messages: up to 12 months after the last contact, unless they become part of your client file;",
-          "technical records of the assistant's work on our server: up to 14 days. OpenAI may keep submitted content for up to 30 days to detect abuse and does not use it to train its models.",
+          "technical records of the assistant's work on our server: up to 14 days. Hetzner does not store the content sent to the language model and does not use it to train models.",
         ],
       },
       {
@@ -273,7 +271,7 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         heading: "4. Instagram и автоматический ИИ-ассистент",
         paragraphs: [
           "На сообщения в Instagram @podolog_warsaw сначала отвечает автоматический ИИ-ассистент; его сообщения отмечены значком 🤖. Ассистент рассказывает о кабинете, услугах, дороге и записи в Booksy. Он не ставит диагнозы, не даёт медицинских советов и не принимает никаких решений в отношении вас. Все переписки читает специалист кабинета и может ответить лично.",
-          "Чтобы ассистент мог ответить, текст сообщений (в том числе голосовые сообщения, преобразованные в текст) передаётся через платформу SendPulse на наш сервер в Германии, а затем языковой модели OpenAI. Фото в OpenAI не передаются: их смотрит только специалист в Instagram.",
+          "Чтобы ассистент мог ответить, текст сообщений передаётся через платформу SendPulse на наш сервер в Германии, а затем языковой модели в сервисе Hetzner, который работает только в европейских дата-центрах. Голосовые сообщения не преобразуются в текст и не передаются ассистенту: их прослушивает специалист. Фото ассистент тоже не получает: их смотрит только специалист в Instagram.",
           "Пожалуйста, не отправляйте в чат данные, которые не нужны для связи или оценки проблемы (например, номер PESEL).",
         ],
       },
@@ -285,16 +283,15 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         items: [
           "Booksy International sp. z o.o.: система записи;",
           "Meta Platforms Ireland Ltd.: Instagram;",
-          "SendPulse: платформа для обработки сообщений в Instagram;",
-          "OpenAI: языковая модель, которая готовит ответы ассистента и преобразует голосовые сообщения в текст;",
-          "Hetzner Online GmbH (Германия): сервер, на котором работают сайт и ассистент;",
+          "SendPulse Inc. (США): платформа для обработки сообщений в Instagram;",
+          "Hetzner Online GmbH (Германия): сервер, на котором работают сайт и ассистент, и языковая модель, которая готовит ответы ассистента (обработка только в ЕС);",
           "бухгалтерия и юридические консультанты.",
         ],
       },
       {
         heading: "6. Передача данных за пределы ЕЭЗ",
         paragraphs: [
-          "OpenAI, Meta и SendPulse могут обрабатывать данные и за пределами Европейской экономической зоны, в том числе в США. В этом случае данные защищены решением Европейской комиссии о надлежащем уровне защиты (EU-US Data Privacy Framework) или стандартными договорными условиями, утверждёнными Европейской комиссией.",
+          "Meta и SendPulse могут обрабатывать данные и за пределами Европейской экономической зоны, в том числе в США. В этом случае данные защищены решением Европейской комиссии о надлежащем уровне защиты (EU-US Data Privacy Framework) или стандартными договорными условиями, утверждёнными Европейской комиссией.",
         ],
       },
       {
@@ -303,7 +300,7 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
           "данные о визитах: в течение оказания услуг, затем в течение сроков, предусмотренных законом или необходимых для защиты требований; фото и видео в карте клиента: планово 5 лет;",
           "финансовые данные: согласно налоговым правилам;",
           "сообщения в Instagram: до 12 месяцев после последнего контакта, если они не стали частью карты клиента;",
-          "технические записи работы ассистента на нашем сервере: до 14 дней. OpenAI может хранить переданные данные до 30 дней для выявления злоупотреблений и не использует их для обучения моделей.",
+          "технические записи работы ассистента на нашем сервере: до 14 дней. Hetzner не хранит данные, переданные языковой модели, и не использует их для обучения моделей.",
         ],
       },
       {
@@ -379,7 +376,7 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         heading: "4. Instagram і автоматичний ШІ-асистент",
         paragraphs: [
           "На повідомлення в Instagram @podolog_warsaw спершу відповідає автоматичний ШІ-асистент; його повідомлення позначені значком 🤖. Асистент розповідає про кабінет, послуги, дорогу та запис у Booksy. Він не ставить діагнозів, не дає медичних порад і не ухвалює жодних рішень щодо вас. Усі листування читає спеціаліст кабінету і може відповісти особисто.",
-          "Щоб асистент міг відповісти, текст повідомлень (зокрема голосові повідомлення, перетворені на текст) передається через платформу SendPulse на наш сервер у Німеччині, а потім мовній моделі OpenAI. Фото до OpenAI не передаються: їх переглядає лише спеціаліст в Instagram.",
+          "Щоб асистент міг відповісти, текст повідомлень передається через платформу SendPulse на наш сервер у Німеччині, а потім мовній моделі в сервісі Hetzner, який працює лише в європейських дата-центрах. Голосові повідомлення не перетворюються на текст і не передаються асистенту: їх прослуховує спеціаліст. Фото асистент також не отримує: їх переглядає лише спеціаліст в Instagram.",
           "Будь ласка, не надсилайте в чат дані, які не потрібні для зв'язку чи оцінки проблеми (наприклад, номер PESEL).",
         ],
       },
@@ -391,16 +388,15 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
         items: [
           "Booksy International sp. z o.o.: система запису;",
           "Meta Platforms Ireland Ltd.: Instagram;",
-          "SendPulse: платформа для обробки повідомлень в Instagram;",
-          "OpenAI: мовна модель, яка готує відповіді асистента та перетворює голосові повідомлення на текст;",
-          "Hetzner Online GmbH (Німеччина): сервер, на якому працюють сайт і асистент;",
+          "SendPulse Inc. (США): платформа для обробки повідомлень в Instagram;",
+          "Hetzner Online GmbH (Німеччина): сервер, на якому працюють сайт і асистент, і мовна модель, яка готує відповіді асистента (обробка лише в ЄС);",
           "бухгалтерія та юридичні консультанти.",
         ],
       },
       {
         heading: "6. Передавання даних за межі ЄЕЗ",
         paragraphs: [
-          "OpenAI, Meta і SendPulse можуть обробляти дані також за межами Європейської економічної зони, зокрема в США. У такому разі дані захищені рішенням Європейської комісії про належний рівень захисту (EU-US Data Privacy Framework) або стандартними договірними умовами, затвердженими Європейською комісією.",
+          "Meta і SendPulse можуть обробляти дані також за межами Європейської економічної зони, зокрема в США. У такому разі дані захищені рішенням Європейської комісії про належний рівень захисту (EU-US Data Privacy Framework) або стандартними договірними умовами, затвердженими Європейською комісією.",
         ],
       },
       {
@@ -409,7 +405,7 @@ export const privacyPolicy: Record<Locale, PrivacyPolicy> = {
           "дані про візити: протягом надання послуг, а потім протягом строків, передбачених законом або потрібних для захисту вимог; фото й відео в картці клієнта: планово 5 років;",
           "фінансові дані: згідно з податковими правилами;",
           "повідомлення в Instagram: до 12 місяців після останнього контакту, якщо вони не стали частиною картки клієнта;",
-          "технічні записи роботи асистента на нашому сервері: до 14 днів. OpenAI може зберігати передані дані до 30 днів для виявлення зловживань і не використовує їх для навчання моделей.",
+          "технічні записи роботи асистента на нашому сервері: до 14 днів. Hetzner не зберігає дані, передані мовній моделі, і не використовує їх для навчання моделей.",
         ],
       },
       {
