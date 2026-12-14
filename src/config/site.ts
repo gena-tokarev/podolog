@@ -26,7 +26,7 @@ export const siteConfig = {
     postalAddress: "ul. Marcina Kasprzaka 31 lok. 230, 01-234 Warszawa",
   },
   bookingUrl:
-    "https://booksy.com/pl-pl/297783_podolog-warszawa-wola_podologia_3_warszawa",
+    "https://podologwawa.booksy.com/k/",
   siteUrl: "https://podolog-warsaw.pl",
   heroImage: "/images/podology-practice-warsaw.png",
   heroImageSize: {
